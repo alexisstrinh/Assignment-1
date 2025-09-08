@@ -1,17 +1,1 @@
-element.style {
-}
-user agent stylesheet
-img {
-    overflow-clip-margin: content-box;
-    overflow: clip;
-}
-user agent stylesheet
-table {
-    border-collapse: separate;
-    text-indent: initial;
-    border-spacing: 2px;
-}
-body {
-    background-color: lightblue;
-    font-family: "Source Sans Pro", sans-serif;
-}
+
